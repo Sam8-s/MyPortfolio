@@ -8,7 +8,7 @@ import { Lock, Mail, KeyRound, AlertCircle, Sparkles, Database, ArrowLeft, Eye, 
 export const Login = () => {
   const navigate = useNavigate();
   const { isDemoMode } = useDb();
-  
+
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -32,9 +32,9 @@ export const Login = () => {
           email,
           password
         });
-        
+
         if (error) throw error;
-        
+
         // Success
         navigate('/admin/dashboard');
       } else {
@@ -75,7 +75,7 @@ export const Login = () => {
       {/* Login box */}
       <div className="w-full max-w-[400px] relative z-10">
         <GlassCard glowColor="cyan" className="p-8 border-white/5 bg-space-dark/80 relative">
-          
+
           {/* Logo Header */}
           <div className="flex flex-col items-center justify-center text-center space-y-3 mb-8">
             <div className="w-12 h-12 rounded-full bg-gradient-to-r from-cyan-500 to-violet-500 flex items-center justify-center font-heading font-black text-lg text-white shadow-[0_0_20px_rgba(6,182,212,0.4)]">
@@ -109,7 +109,7 @@ export const Login = () => {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="d.samyu2626@gmail.com"
+                placeholder="[admin123@gmail.com]"
                 className="w-full text-sm py-2 px-3 focus:border-cyan-400 focus:shadow-[0_0_8px_rgba(6,182,212,0.2)] bg-white/5 border border-white/10 rounded-lg text-white"
                 disabled={isLoading}
               />

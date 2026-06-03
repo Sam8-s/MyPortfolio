@@ -44,7 +44,7 @@ export const DashboardLayout = () => {
       } else {
         // Supabase production session verification
         const { data: { session } } = await supabase.auth.getSession();
-        const adminEmail = import.meta.env.VITE_ADMIN_EMAIL || 'admin123@gmail.com';
+        const adminEmail = import.meta.env.VITE_ADMIN_EMAIL || 'd.samyu2626@gmail.com';
         if (session && session.user && session.user.email === adminEmail) {
           setAuthorized(true);
         } else {

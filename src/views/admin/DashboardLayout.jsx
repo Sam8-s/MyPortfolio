@@ -44,7 +44,7 @@ export const DashboardLayout = () => {
       } else {
         // Supabase production session verification
         const { data: { session } } = await supabase.auth.getSession();
-        const adminEmail = import.meta.env.VITE_ADMIN_EMAIL || 'd.samyu2626@gmail.com';
+        const adminEmail = import.meta.env.VITE_ADMIN_EMAIL || 'admin123@gmail.com';
         if (session && session.user && session.user.email === adminEmail) {
           setAuthorized(true);
         } else {
@@ -123,11 +123,11 @@ export const DashboardLayout = () => {
 
   return (
     <div className="min-h-screen bg-space-black text-gray-300 flex flex-col md:flex-row">
-      
+
       {/* 1. Sidebar Column Navigation */}
       <aside className="w-full md:w-64 bg-space-dark/80 backdrop-blur-md border-b md:border-b-0 md:border-r border-white/5 p-6 flex flex-col justify-between shrink-0">
         <div className="space-y-8">
-          
+
           {/* Admin title header */}
           <div className="flex items-center gap-2 border-b border-white/5 pb-4">
             <div className="w-8 h-8 rounded-full bg-gradient-to-r from-cyan-500 to-violet-500 flex items-center justify-center font-heading font-black text-xs text-white shadow-md">
@@ -185,7 +185,7 @@ export const DashboardLayout = () => {
 
       {/* 2. Main content display panel */}
       <main className="flex-1 flex flex-col min-h-0 bg-[#06080e]/40">
-        
+
         {/* Upper stats summary dashboard bar */}
         <section className="bg-space-dark/40 border-b border-white/5 py-4 px-6 md:px-8 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-2">
